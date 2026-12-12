@@ -48,7 +48,7 @@ body {
 }
 
 .header h1 {
-  font-size: 30px;
+  font-size: 40px;
   font-weight: 500;
   text-decoration: underline;
   text-underline-offset: 7px;
@@ -58,13 +58,13 @@ body {
 .contact {
   font-size: 16px;
   font-weight: bold;
-  line-height: 1.5;
+  line-height: 1.3;
   white-space: nowrap;
 }
 
 .section-title {
-  font-size: 20px;
-  margin: 20px 15px 12px;
+  font-size: 24px;
+  margin: 20px 15px 6px;
 }
 
 /* 표 */
@@ -76,8 +76,8 @@ table {
 
 .main-table {
   border: 5px solid black;
-  margin-bottom: 16px;
-  font-size: 18px;
+  margin-bottom: 18px;
+  font-size: 20px;
   text-align: center;
 }
 
@@ -126,7 +126,8 @@ table {
   height: 32px;
   border: 0;
   outline: none;
-  font-size: 16px;
+  font-weight: bold;
+  font-size: 22px;
   background: transparent;
 }
 
@@ -134,9 +135,9 @@ table {
 .notice {
   border: 5px solid black;
   padding: 8px 10px;
-  font-size: 16px;
+  font-size: 18px;
   line-height: 1.2;
-  margin-bottom: 14px;
+  margin-bottom: 2px;
 }
 
 .notice-line {
@@ -147,7 +148,7 @@ table {
 
 .circle {
   font-size: 14px;
-  line-height: 1.2;
+  line-height: 1.6;
 }
 
 .notice-check {
@@ -172,8 +173,9 @@ input[type=checkbox] {
   justify-content: flex-end;
   align-items: center;
   gap: 6px;
-  margin: 5px 10px 30px;
-  font-size: 16px;
+  margin: -24px 12px 1px;
+  font-weight: bold;
+  font-size: 20px;
 }
 
 .agree-box {
@@ -183,8 +185,8 @@ input[type=checkbox] {
 
 /* 설명 */
 .description {
-  font-size: 18px;
-  line-height: 1.4;
+  font-size: 20px;
+  line-height: 1.3;
   text-align: justify;
   padding: 0 14px;
 }
@@ -192,11 +194,11 @@ input[type=checkbox] {
 /* 개인정보 */
 .privacy {
   border: 1px solid #333;
-  padding: 5px 13px 10px;
+  padding: 1px 13px 10px;
 }
 
 .privacy-title {
-  font-size: 18px;
+  font-size: 22px;
   margin: 5px 15px 10px;
 }
 
@@ -211,7 +213,7 @@ input[type=checkbox] {
   border: 1px solid #222;
   padding: 5px 3px;
   height: auto;
-  line-height: 1.2;
+  line-height: 1.5;
   word-break: keep-all;
 }
 
@@ -221,15 +223,15 @@ input[type=checkbox] {
 }
 
 .privacy-table input[type=checkbox] {
-  width: 20px;
-  height: 20px;
+  width: 23px;
+  height: 23px;
 }
 
 /* 수신처 */
 .recipient {
-  font-size: 20px;
-  margin: 10px 15px;
-  line-height: 1.4;
+  font-size: 22px;
+  margin: 8px 14px;
+  line-height: 1.2;
 }
 
 /* 서명 */
@@ -238,14 +240,15 @@ input[type=checkbox] {
   min-width: 0;
   margin-left: auto;
   border: 4px solid black;
-  padding: 7px 9px 4px;
+  padding: 2px 5px 4px;
 }
 
 .date-row {
   display: flex;
   justify-content: flex-end;
-  gap: 8px;
-  font-size: 14px;
+  gap: 6px;
+  font-size: 20px;
+  font-weight: bold;
   align-items: center;
 }
 
@@ -256,16 +259,18 @@ input[type=checkbox] {
   border: 0;
   border-bottom: 1px solid black;
   text-align: center;
-  font-size: 14px;
+  font-size: 20px;
+  font-weight: bold;
 }
 
 .sign-row {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 5px;
-  font-size: 14px;
-  margin-top: 5px;
+  gap: 2px;
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 2px;
 }
 
 .applicant {
@@ -273,7 +278,7 @@ input[type=checkbox] {
   min-width: 0;
   border: 0;
   border-bottom: 1px solid black;
-  font-size: 13px;
+  font-size: 20px;
   text-align: center;
   outline: none;
 }
@@ -281,11 +286,11 @@ input[type=checkbox] {
 .signature-canvas {
   display: block;
   width: 100%;
-  height: 65px;
+  height: 60px;
   border: 1px solid #aaa;
   background: #fff;
   touch-action: none;
-  margin-top: 5px;
+  margin-top: 2px;
 }
 
 .signature-tools {
@@ -635,7 +640,8 @@ input[type=checkbox] {
 }
 
 
-/* 모바일: A4 원본 비율과 배치를 유지한 채 화면에 맞춰 축소 */
+
+/* 모바일에서도 A4 한 장 비율 유지 + 한 화면에 맞춤 */
 .page-frame {
   width: 870px;
   height: 1160px;
@@ -646,6 +652,7 @@ input[type=checkbox] {
   html, body {
     width: 100%;
     min-height: 100%;
+    margin: 0;
     overflow-x: hidden;
   }
   body {
@@ -658,7 +665,7 @@ input[type=checkbox] {
     width: calc(870px * var(--fit-scale, 0.4));
     height: calc(1160px * var(--fit-scale, 0.4));
     flex: 0 0 auto;
-    margin: 8px auto 0;
+    margin: 6px auto 0;
   }
   .paper {
     width: 870px !important;
@@ -668,12 +675,12 @@ input[type=checkbox] {
     margin: 0 !important;
     padding: 40px 30px !important;
     border: 1px solid #bbb !important;
-    box-shadow: 0 2px 8px rgba(0,0,0,.08) !important;
+    box-shadow: 0 1px 5px rgba(0,0,0,.08) !important;
     overflow: hidden !important;
     transform: scale(var(--fit-scale, 0.4));
     transform-origin: top left;
   }
-  /* A4 문서 내부는 데스크톱용 고정 레이아웃으로 유지 */
+  /* 기존 A4 배치 유지 */
   .header {
     flex-direction: row !important;
     align-items: center !important;
@@ -684,50 +691,66 @@ input[type=checkbox] {
   .contact {
     width: auto !important;
     font-size: 16px !important;
+    line-height: 1.3 !important;
     text-align: right !important;
   }
-  .section-title { font-size: 18px !important; margin: 20px 15px 12px !important; }
-  .main-table { border-width: 5px !important; font-size: 16px !important; }
+  .section-title { font-size: 18px !important; margin: 16px 15px 8px !important; }
+  .main-table { border-width: 5px !important; font-size: 16px !important; margin-bottom: 14px !important; }
   .main-table td { height: 24px !important; padding: 2px !important; font-size: 16px !important; }
   .field, .dot-input, .applicant, .date-row input {
     min-height: 0 !important;
     height: 32px !important;
     font-size: inherit !important;
-    padding: 0 !important;
+    padding: 0 2px !important;
   }
   .dot-field { gap: 12px !important; padding: 0 8px !important; }
-  .dot { flex-basis: 19px !important; width: 19px !important; height: 19px !important; }
-  .notice { border-width: 5px !important; padding: 8px 10px !important; font-size: 16px !important; line-height: 1.5 !important; }
+  .dot { flex: 0 0 19px !important; width: 19px !important; height: 19px !important; }
+  .notice { border-width: 5px !important; padding: 8px 10px !important; font-size: 16px !important; line-height: 1.45 !important; }
   .notice-line { flex-wrap: nowrap !important; gap: 12px !important; }
-  .description { font-size: 15px !important; line-height: 1.6 !important; padding: 0 14px !important; }
-  .agree-top { margin: 5px 10px 30px !important; font-size: 16px !important; }
+  .notice-check { font-size: 14px !important; }
+  .description { font-size: 15px !important; line-height: 1.5 !important; padding: 0 14px !important; }
+  .agree-top { margin: 4px 10px 12px !important; font-size: 16px !important; }
   .agree-box { border-width: 5px !important; padding: 5px 18px !important; }
-  .privacy { padding: 5px 13px 10px !important; }
-  .privacy-title { font-size: 14px !important; margin: 5px 15px 10px !important; }
-  .privacy-table { font-size: 14px !important; }
-  .privacy-table th, .privacy-table td { padding: 5px 3px !important; font-size: 14px !important; }
+  input[type=checkbox] { width: 20px !important; height: 20px !important; min-height: 20px !important; }
+  .privacy { padding: 5px 13px 8px !important; }
+  .privacy-title { font-size: 14px !important; margin: 5px 15px 8px !important; }
+  .privacy-table { font-size: 13px !important; margin: 6px 0 !important; }
+  .privacy-table th, .privacy-table td {
+    padding: 4px 3px !important;
+    font-size: 13px !important;
+    line-height: 1.3 !important;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+  }
   .privacy-table input[type=checkbox] { width: 20px !important; height: 20px !important; }
-  .recipient { font-size: 20px !important; margin: 10px 15px !important; }
-  .signature-area { width: 50% !important; border-width: 4px !important; padding: 7px 9px 4px !important; }
-  .date-row { gap: 8px !important; font-size: 14px !important; }
-  .date-row input { width: 50px !important; }
-  .sign-row { flex-wrap: nowrap !important; font-size: 14px !important; }
-  .applicant { width: 100px !important; }
+  .recipient { font-size: 18px !important; margin: 7px 12px !important; line-height: 1.3 !important; }
+  .signature-area { width: 50% !important; border-width: 4px !important; padding: 5px 8px 4px !important; }
+  .date-row { gap: 6px !important; font-size: 16px !important; }
+  .date-row input { width: 46px !important; font-size: 16px !important; }
+  .sign-row { flex-wrap: nowrap !important; font-size: 15px !important; gap: 2px !important; }
+  .applicant { width: 90px !important; }
   .signature-canvas { height: 65px !important; }
-  .signature-tools { margin-top: 5px !important; }
+  .signature-tools { margin-top: 4px !important; }
+  .signature-tools button { min-height: 30px; font-size: 13px; padding: 3px 8px; }
   .action-buttons {
-    width: calc(100vw - 20px);
-    margin: 8px auto 14px !important;
+    width: calc(100vw - 20px) !important;
+    margin: 7px auto 12px !important;
     flex-direction: row !important;
+    gap: 8px !important;
   }
   .action-buttons button {
     flex: 1;
-    min-height: 42px !important;
-    padding: 8px 6px !important;
-    font-size: 13px !important;
+    min-height: 44px !important;
+    padding: 7px 5px !important;
+    font-size: 15px !important;
   }
 }
+@media screen and (max-width: 380px) {
+  .paper { padding-left: 30px !important; padding-right: 30px !important; }
+  .privacy-table th, .privacy-table td { font-size: 12px !important; }
+}
 
+/* JPG 저장은 A4 원본 전체를 고해상도로 캡처 */
 </style>
 </head>
 
@@ -858,7 +881,7 @@ input[type=checkbox] {
 
     <div class="privacy-title">
  <span style="font-size: calc(1em - 1pt);">    
- 개인정보 수집·이용에 대한 동의(필수)
+ □ 개인정보 수집·이용에 대한 동의(필수)
 </span>
     </div>
 
@@ -943,7 +966,7 @@ input[type=checkbox] {
 
       <div class="sign-row">
         <span>위 신청인</span>
-        <input class="applicant" type="text" placeholder="성명">
+        <input class="applicant" type="text" placeholder="성   명">
         <span>서명 또는 (인)</span>
       </div>
 
@@ -963,9 +986,8 @@ input[type=checkbox] {
 </div></div>
 
 <div class="action-buttons">
-  
-  <button type="button" id="saveJpgButton" onclick="saveAsJpg()">
-    JPG 이미지 저장
+    <button type="button" id="saveJpgButton" onclick="saveAsJpg()">
+    이미지 저장
   </button>
 </div>
 
@@ -986,12 +1008,14 @@ async function saveAsJpg() {
   try {
     // 입력 내용과 서명 캔버스를 포함해 문서 본문만 JPG로 저장합니다.
     const canvasImage = await html2canvas(paper, {
-      scale: Math.max(2, window.devicePixelRatio || 1),
+      scale: Math.max(3, (window.devicePixelRatio || 1) * 2),
       backgroundColor: "#ffffff",
       useCORS: true,
       logging: false,
       scrollX: 0,
-      scrollY: -window.scrollY
+      scrollY: 0,
+      windowWidth: paper.scrollWidth,
+      windowHeight: paper.scrollHeight
     });
 
     const link = document.createElement("a");
